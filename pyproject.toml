@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iban-bank-lookup"
+version = "0.1.0"
+description = "Zero-dependency IBAN validator and live OpenIBAN bank/BIC lookup"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+iban-bank-lookup = "iban_bank_lookup.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
