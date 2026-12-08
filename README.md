@@ -42,6 +42,8 @@ python3 -m unittest discover -s tests -v
 
 ## Related Projects
 
+- [ua-bank-lookup](https://github.com/dmitrenkoivan/ua-bank-lookup) — Dedicated Ukrainian bank lookup via NBU (`bank.gov.ua`) by IBAN, MFO, EDRPOU, or name
+- [nbu-fx-rates](https://github.com/dmitrenkoivan/nbu-fx-rates) — Live NBU (`bank.gov.ua`) official exchange rates importer (EN/UA)
 - [iban-validator](https://github.com/dmitrenkoivan/iban-validator) — Offline Python library & CLI for ISO 13616 IBAN validation across 91 countries
 - [isin-enricher](https://github.com/dmitrenkoivan/isin-enricher) — Live ISIN enrichment via OpenFIGI & GLEIF APIs (no local database)
 - [isin-validator](https://github.com/dmitrenkoivan/isin-validator) — Offline Python library & CLI for ISO 6166 ISIN validation
