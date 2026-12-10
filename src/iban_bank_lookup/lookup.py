@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Ivan Dmytrenko (https://github.com/dmitrenkoivan/iban-bank-lookup)
+# SPDX-License-Identifier: Apache-2.0
 """Validate IBANs (ISO 13616) locally and look up bank info live via OpenIBAN & NBU."""
 
 from __future__ import annotations

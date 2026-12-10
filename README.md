@@ -36,7 +36,7 @@ python3 -m unittest discover -s tests -v
 
 ## License & Legal Notice
 
-- **Code License:** Released under the [MIT License](./LICENSE).
+- **Code License:** Released under the [Apache-2.0 License](./LICENSE) (see [NOTICE](./NOTICE) for required attribution to Ivan Dmytrenko and this repository).
 - **External Data Sources:** Bank metadata is queried live from [`openiban.com`](https://openiban.com/) and the [National Bank of Ukraine Open Data API](https://bank.gov.ua/en/about/open-data) (`bank.gov.ua`) on demand. No external bank directory is stored, cached, or redistributed in this repository.
 - **Disclaimer:** Provided for engineering and operational reference only; verify critical payment routing against your payment processor or official SWIFT/SEPA directory.
 

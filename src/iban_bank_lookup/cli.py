@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Ivan Dmytrenko (https://github.com/dmitrenkoivan/iban-bank-lookup)
+# SPDX-License-Identifier: Apache-2.0
 """CLI for live IBAN bank lookup via OpenIBAN."""
 
 from __future__ import annotations
