@@ -28,6 +28,17 @@ PYTHONPATH=src python3 -m iban_bank_lookup DE89370400440532013000 "UA21 322313 0
 PYTHONPATH=src python3 -m iban_bank_lookup DE89370400440532013000 --json
 ```
 
+### Use as a Python library
+
+```python
+from iban_bank_lookup import is_valid_iban, lookup_bank_from_iban
+
+assert is_valid_iban("DE89370400440532013000") is True
+
+res = lookup_bank_from_iban("DE89370400440532013000")
+print(res["bank"]["name"], res["bank"]["bic"])
+```
+
 ### Run Tests
 
 ```bash
